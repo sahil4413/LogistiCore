@@ -77,10 +77,6 @@ app/
 └── public/            # Static assets
 ```
 
-## 🎯 Google Solution Challenge
-
-This project was built for the Google Solution Challenge, demonstrating innovative solutions for supply chain optimization using modern web technologies.
-
 ## 📝 License
 
 MIT License - feel free to use this project for learning and development purposes.
