@@ -1,0 +1,38 @@
+[
+  {
+    "id": "D001",
+    "location": "Nagpur",
+    "type": "Traffic Congestion",
+    "severity": "high",
+    "description": "Heavy traffic due to festival",
+    "lat": 21.1458,
+    "lng": 79.0882
+  },
+  {
+    "id": "D002",
+    "location": "Bhopal",
+    "type": "Weather Delay",
+    "severity": "medium",
+    "description": "Heavy rain causing delays",
+    "lat": 23.2599,
+    "lng": 77.4126
+  },
+  {
+    "id": "D003",
+    "location": "Hyderabad",
+    "type": "Route Blockage",
+    "severity": "high",
+    "description": "Road construction blocking route",
+    "lat": 17.3850,
+    "lng": 78.4867
+  },
+  {
+    "id": "D004",
+    "location": "Ahmedabad",
+    "type": "Traffic Congestion",
+    "severity": "low",
+    "description": "Minor traffic jam",
+    "lat": 23.0225,
+    "lng": 72.5714
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "id": "S001",
+    "origin": "Mumbai",
+    "destination": "Delhi",
+    "status": "In Transit",
+    "currentLat": 19.0760,
+    "currentLng": 72.8777,
+    "route": [
+      [19.0760, 72.8777],
+      [21.1458, 79.0882],
+      [23.2599, 77.4126],
+      [28.7041, 77.1025]
+    ],
+    "eta": "2026-04-28T10:00:00Z",
+    "delay": false,
+    "riskScore": 2
+  },
+  {
+    "id": "S002",
+    "origin": "Bangalore",
+    "destination": "Chennai",
+    "status": "Delivered",
+    "currentLat": 13.0827,
+    "currentLng": 80.2707,
+    "route": [
+      [12.9716, 77.5946],
+      [13.0827, 80.2707]
+    ],
+    "eta": "2026-04-27T15:00:00Z",
+    "delay": false,
+    "riskScore": 1
+  },
+  {
+    "id": "S003",
+    "origin": "Kolkata",
+    "destination": "Hyderabad",
+    "status": "Delayed",
+    "currentLat": 17.3850,
+    "currentLng": 78.4867,
+    "route": [
+      [22.5726, 88.3639],
+      [20.5937, 78.9629],
+      [17.3850, 78.4867]
+    ],
+    "eta": "2026-04-29T12:00:00Z",
+    "delay": true,
+    "riskScore": 4
+  },
+  {
+    "id": "S004",
+    "origin": "Ahmedabad",
+    "destination": "Pune",
+    "status": "In Transit",
+    "currentLat": 18.5204,
+    "currentLng": 73.8567,
+    "route": [
+      [23.0225, 72.5714],
+      [21.1458, 79.0882],
+      [18.5204, 73.8567]
+    ],
+    "eta": "2026-04-28T08:00:00Z",
+    "delay": false,
+    "riskScore": 3
+  },
+  {
+    "id": "S005",
+    "origin": "Jaipur",
+    "destination": "Lucknow",
+    "status": "In Transit",
+    "currentLat": 26.8467,
+    "currentLng": 80.9462,
+    "route": [
+      [26.9124, 75.7873],
+      [26.8467, 80.9462]
+    ],
+    "eta": "2026-04-28T14:00:00Z",
+    "delay": false,
+    "riskScore": 2
+  }
+]
